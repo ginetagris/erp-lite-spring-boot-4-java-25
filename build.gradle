@@ -31,8 +31,16 @@ subprojects {
 
     dependencies {
         // Lombok para todos los módulos
-        compileOnly 'org.projectlombok:lombok'
-        annotationProcessor 'org.projectlombok:lombok'
+        compileOnly 'org.projectlombok:lombok:1.18.42'
+        annotationProcessor 'org.projectlombok:lombok:1.18.42'
+
+        // MapStruct para todos los módulos
+        implementation 'org.mapstruct:mapstruct:1.6.3.Final'
+        annotationProcessor 'org.mapstruct:mapstruct-processor:1.6.3.Final'
+
+        //Binding lombok y MapStruct
+        annotationProcessor 'org.projectlombok:lombok-mapstruct-binding:0.2.0'
+
 
         // Testing
         testImplementation 'org.springframework.boot:spring-boot-starter-test'

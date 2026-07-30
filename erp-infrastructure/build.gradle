@@ -3,4 +3,21 @@ dependencies {
     implementation project(':erp-common')
     implementation project(':erp-domain')
     implementation project(':erp-application')
+
+    //sql
+    implementation 'org.postgresql:postgresql:42.7.8'
+    implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
+
+    //MongoDB
+    implementation 'org.springframework.boot:spring-boot-starter-data-mongodb'
+
+    //Redis
+    implementation 'org.springframework.boot:spring-boot-starter-data-redis'
+
+    //cache
+    implementation 'org.springframework.boot:spring-boot-starter-cache'
+
+
+
+
 }
