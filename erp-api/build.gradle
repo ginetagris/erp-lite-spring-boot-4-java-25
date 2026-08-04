@@ -11,4 +11,6 @@ dependencies {
     implementation project(':erp-domain')
     implementation project(':erp-application')
     implementation project(':erp-infrastructure')
+
+    testRuntimeOnly 'com.h2database:h2'
 }
